@@ -12,7 +12,6 @@ I'm passionate about building scalable backend applications with Java and Spring
 * ⚙️ Experienced with Spring Boot
 * 🗄️ Working with SQL Databases and REST APIs
 * ♟️ Chess Enthusiast
-* 🔍 Detective Conan Fan
 
 ## 🛠️ Tech Stack
 
